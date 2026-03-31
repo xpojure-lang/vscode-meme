@@ -1,13 +1,13 @@
 {
-  "name": "beme",
-  "displayName": "Beme",
-  "description": "Syntax highlighting for the beme language — M-expression syntax over Clojure.",
+  "name": "meme",
+  "displayName": "Meme",
+  "description": "Syntax highlighting for the meme language — M-expression syntax over Clojure.",
   "version": "0.4.0",
   "publisher": "xpojure-lang",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/xpojure-lang/vscode-beme.git"
+    "url": "https://github.com/xpojure-lang/vscode-meme.git"
   },
   "engines": {
     "vscode": "^1.75.0"
@@ -16,17 +16,17 @@
   "contributes": {
     "languages": [
       {
-        "id": "beme",
-        "aliases": ["Beme", "beme"],
-        "extensions": [".beme", ".meme"],
+        "id": "meme",
+        "aliases": ["Meme", "meme"],
+        "extensions": [".meme"],
         "configuration": "./language-configuration.json"
       }
     ],
     "grammars": [
       {
-        "language": "beme",
-        "scopeName": "source.beme",
-        "path": "./syntaxes/beme.tmLanguage.json"
+        "language": "meme",
+        "scopeName": "source.meme",
+        "path": "./syntaxes/meme.tmLanguage.json"
       }
     ]
   }

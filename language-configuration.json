@@ -21,13 +21,7 @@
   ],
   "wordPattern": "[a-zA-Z_\\-.*+!?<>=&/][a-zA-Z0-9_\\-.*+!?<>=&/']*",
   "indentationRules": {
-    "increaseIndentPattern": "\\b(begin)\\b|[\\(\\[\\{]\\s*$",
-    "decreaseIndentPattern": "^\\s*(end|[\\)\\]\\}])"
-  },
-  "folding": {
-    "markers": {
-      "start": "\\bbegin\\b",
-      "end": "\\bend\\b"
-    }
+    "increaseIndentPattern": "[\\(\\[\\{]\\s*$",
+    "decreaseIndentPattern": "^\\s*[\\)\\]\\}]"
   }
 }

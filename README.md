@@ -1,5 +1,16 @@
-# vscode-beme
+# vscode-meme
 
-> **Archived.** Superseded by [vscode-meme](https://github.com/xpojure-lang/vscode-meme).
+VS Code extension for the [meme](https://github.com/xpojure-lang/meme-clj) language — M-expression syntax for Clojure.
 
-VS Code extension for `.beme` syntax highlighting. For the active meme syntax, use vscode-meme.
+Provides syntax highlighting for `.meme` files.
+
+## Install
+
+From VSIX:
+```
+code --install-extension meme-0.4.0.vsix
+```
+
+## License
+
+MIT
